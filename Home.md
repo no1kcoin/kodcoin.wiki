@@ -1,6 +1,6 @@
 Welcome to the kodcoin wiki!
 
-
+![](https://blog.naver.com/calixmoon/221312768202)
 <KOD ウォレットユーザーガイド >
 <KOD 지갑 실행 가이드>
 
@@ -37,11 +37,4 @@ staking=1
 再次请实行了钱包的文件
 지갑을 재실행 한다.
 
- Pages 1
-
-Find a Page…
-Home
-Clone this wiki locally
-
-https://github.com/kech1004/QT.wiki.git
-© 2018 GitHub, Inc.
+ 
