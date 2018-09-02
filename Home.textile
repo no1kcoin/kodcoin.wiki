@@ -1,6 +1,8 @@
 Welcome to the kodcoin wiki!
 
-!https://blog.naver.com/calixmoon/221312768202(qT)!
+"https://blog.naver.com/calixmoon/221312768202":한국인을 위한 블로그 참조
+
+
 <KOD ウォレットユーザーガイド >
 <KOD 지갑 실행 가이드>
 
